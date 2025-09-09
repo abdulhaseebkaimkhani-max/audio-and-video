@@ -1,0 +1,33 @@
+li {
+    float: left;
+    list-style: none;
+    padding: 5px;
+    margin: 10px;
+    font-size: large;
+    background-color: black;
+    color: aliceblue;
+}
+
+.navbar {
+    background-color: black;
+    overflow: auto;
+    border-radius: 10px;
+}
+
+a {
+    color: antiquewhite;
+}
+
+di.search {
+    color: aliceblue;
+}
+
+h2 {
+    color: mediumslateblue;
+}
+
+.text-1 {
+    color: brown;
+    text-align: left;
+    size: 10px;
+}
